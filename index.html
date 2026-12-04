@@ -3,69 +3,72 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hollman Foods — En construcción</title>
+<title>Hollman Foods — Sitio en construcción</title>
 <meta name="description" content="Hollman Foods. Nuestro sitio oficial está en construcción. Muy pronto.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23173F2C'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23FAF7F2' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Hollman Foods">
+<meta property="og:description" content="Nuestro sitio oficial está en construcción. Muy pronto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.hollmanfoods.com/">
+<meta property="og:image" content="https://www.hollmanfoods.com/og-logo.jpg">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { height: 100%; }
   body {
     font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
-    background: #FAF7F2;
-    color: #173F2C;
+    background: #FFFFFF;
+    color: #333333;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    min-height: 100vh;
-    padding: 24px;
+    padding: 28px 16px 20px;
     text-align: center;
   }
-  .brand {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(2.4rem, 7vw, 4.2rem);
+  .portada {
+    max-height: 64vh;
+    max-width: min(92vw, 520px);
+    width: auto;
+    height: auto;
+    display: block;
+  }
+  .gears { margin-top: 10px; }
+  .spin { transform-box: fill-box; transform-origin: center; animation: rot 7s linear infinite; }
+  .spin-rev { transform-box: fill-box; transform-origin: center; animation: rotrev 4.6s linear infinite; }
+  @keyframes rot { to { transform: rotate(360deg); } }
+  @keyframes rotrev { to { transform: rotate(-360deg); } }
+  @media (prefers-reduced-motion: reduce) {
+    .spin, .spin-rev { animation: none; }
+  }
+  h1 {
+    margin-top: 6px;
+    font-size: clamp(1.05rem, 3.4vw, 1.5rem);
     font-weight: 700;
-    letter-spacing: 0.14em;
-    line-height: 1.1;
-  }
-  .rule {
-    width: 72px;
-    height: 3px;
-    background: #C9A227;
-    border: none;
-    margin: 26px auto;
-  }
-  .status {
-    font-size: clamp(1rem, 3vw, 1.35rem);
-    font-weight: 600;
-    letter-spacing: 0.42em;
-    text-transform: uppercase;
-    text-indent: 0.42em;
-  }
-  .sub {
-    margin-top: 18px;
-    font-size: clamp(0.95rem, 2.4vw, 1.05rem);
-    color: #5A6B60;
-    max-width: 420px;
-  }
-  footer {
-    position: fixed;
-    bottom: 22px;
-    left: 0;
-    right: 0;
-    font-size: 0.8rem;
-    letter-spacing: 0.18em;
-    color: #8A968C;
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
     text-transform: uppercase;
   }
+  h1 .naranja { color: #FF6600; }
+  .sub { margin-top: 12px; font-size: clamp(0.92rem, 2.4vw, 1.02rem); color: #777777; }
+  footer { margin-top: 26px; font-size: 0.78rem; letter-spacing: 0.18em; color: #AAAAAA; text-transform: uppercase; }
 </style>
 </head>
 <body>
   <main>
-    <div class="brand">HOLLMAN FOODS</div>
-    <hr class="rule">
-    <div class="status">En construcción</div>
-    <p class="sub">Nuestro sitio oficial está en preparación. Muy pronto.</p>
+    <img class="portada" src="/portada.jpg" alt="Hollman Foods">
+    <div class="gears" aria-hidden="true">
+      <svg width="118" height="72" viewBox="0 0 200 120" role="img">
+        <path class="spin" fill="#FF6600" fill-rule="evenodd" d="M94.0,60.0 L93.2,67.4 L103.7,74.2 L100.7,81.5 L88.4,78.7 L84.0,84.0 L78.2,88.7 L80.9,101.0 L73.5,104.0 L66.9,93.3 L60.0,94.0 L52.6,93.2 L45.8,103.7 L38.5,100.7 L41.3,88.4 L36.0,84.0 L31.3,78.2 L19.0,80.9 L16.0,73.5 L26.7,66.9 L26.0,60.0 L26.8,52.6 L16.3,45.8 L19.3,38.5 L31.6,41.3 L36.0,36.0 L41.8,31.3 L39.1,19.0 L46.5,16.0 L53.1,26.7 L60.0,26.0 L67.4,26.8 L74.2,16.3 L81.5,19.3 L78.7,31.6 L84.0,36.0 L88.7,41.8 L101.0,39.1 L104.0,46.5 L93.3,53.1 Z M45,60 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z"/>
+        <g transform="translate(146,80) scale(0.6) translate(-60,-60)">
+          <path class="spin-rev" fill="#33CC33" fill-rule="evenodd" d="M94.0,60.0 L93.2,67.4 L103.7,74.2 L100.7,81.5 L88.4,78.7 L84.0,84.0 L78.2,88.7 L80.9,101.0 L73.5,104.0 L66.9,93.3 L60.0,94.0 L52.6,93.2 L45.8,103.7 L38.5,100.7 L41.3,88.4 L36.0,84.0 L31.3,78.2 L19.0,80.9 L16.0,73.5 L26.7,66.9 L26.0,60.0 L26.8,52.6 L16.3,45.8 L19.3,38.5 L31.6,41.3 L36.0,36.0 L41.8,31.3 L39.1,19.0 L46.5,16.0 L53.1,26.7 L60.0,26.0 L67.4,26.8 L74.2,16.3 L81.5,19.3 L78.7,31.6 L84.0,36.0 L88.7,41.8 L101.0,39.1 L104.0,46.5 L93.3,53.1 Z M45,60 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z"/>
+        </g>
+      </svg>
+    </div>
+    <h1>Sitio en <span class="naranja">construcción</span></h1>
+    <p class="sub">Estamos preparando nuestro sitio oficial. Muy pronto.</p>
   </main>
   <footer>© 2026 Hollman Foods</footer>
 </body>
