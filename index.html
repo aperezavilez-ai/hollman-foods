@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hollman Foods — Sitio en construcción</title>
 <meta name="description" content="Hollman Foods. Nuestro sitio oficial está en construcción. Muy pronto.">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=2">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta property="og:title" content="Hollman Foods">
 <meta property="og:description" content="Nuestro sitio oficial está en construcción. Muy pronto.">
 <meta property="og:type" content="website">
@@ -26,7 +26,13 @@
     align-items: center;
     justify-content: center;
     padding: 28px 16px 20px;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
+    width: 100%;
   }
   .portada {
     max-height: 64vh;
@@ -35,7 +41,7 @@
     height: auto;
     display: block;
   }
-  .gears { margin-top: 10px; }
+  .gears { margin-top: 12px; line-height: 0; }
   .spin { transform-box: fill-box; transform-origin: center; animation: rot 7s linear infinite; }
   .spin-rev { transform-box: fill-box; transform-origin: center; animation: rotrev 4.6s linear infinite; }
   @keyframes rot { to { transform: rotate(360deg); } }
@@ -44,16 +50,17 @@
     .spin, .spin-rev { animation: none; }
   }
   h1 {
-    margin-top: 6px;
+    margin-top: 10px;
     font-size: clamp(1.05rem, 3.4vw, 1.5rem);
     font-weight: 700;
     letter-spacing: 0.34em;
     text-indent: 0.34em;
     text-transform: uppercase;
+    text-align: center;
   }
   h1 .naranja { color: #FF6600; }
-  .sub { margin-top: 12px; font-size: clamp(0.92rem, 2.4vw, 1.02rem); color: #777777; }
-  footer { margin-top: 26px; font-size: 0.78rem; letter-spacing: 0.18em; color: #AAAAAA; text-transform: uppercase; }
+  .sub { margin-top: 12px; font-size: clamp(0.92rem, 2.4vw, 1.02rem); color: #777777; text-align: center; }
+  footer { margin-top: 26px; font-size: 0.78rem; letter-spacing: 0.18em; color: #AAAAAA; text-transform: uppercase; text-align: center; }
 </style>
 </head>
 <body>
